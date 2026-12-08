@@ -64,13 +64,14 @@
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Tech |
-|---|---|---|
-| 📘 [**Physical AI & Humanoid Robotics Textbook**](https://github.com/Workownix/hackathon-book) | Interactive 27-chapter Docusaurus textbook with a RAG-powered AI chatbot, personalised learning and Urdu translation (hackathon project) | React · TypeScript · FastAPI · OpenAI · Qdrant |
-| 🤖 [**Workownix Assistant**](https://github.com/Workownix/workownix-Assistant) | AI chat assistant built with Python and Chainlit | Python · Chainlit · OpenAI |
-| 🎓 [**Institute Admission Form**](https://github.com/Workownix/institute-admission-form-) | Clean, responsive admission form for an IT institute | HTML · CSS |
-| ⚖️ [**BMI Calculator**](https://github.com/Workownix/BMI-Calculator) | Simple web app to calculate Body Mass Index | HTML · CSS · JavaScript |
-| 🎮 [**Tic Tac Toe Game**](https://github.com/Workownix/tic-tac-teo-game) | Classic two-player game in the browser | HTML · CSS · JavaScript |
+| Project | What it is | Tech | Live |
+|---|---|---|---|
+| 📘 [**Physical AI & Humanoid Robotics Textbook**](https://github.com/Workownix/hackathon-book) | Interactive 27-chapter textbook with a RAG-powered AI chatbot, personalised learning and Urdu translation (hackathon project) | React · TypeScript · FastAPI · OpenAI · Qdrant | [🔗 Demo](https://hackathon-book-tawny.vercel.app) |
+| 🤖 [**Workownix Assistant**](https://github.com/Workownix/workownix-Assistant) | Smart AI chat assistant | Python · Chainlit · LiteLLM | — |
+| 🎓 [**Institute Admission Form**](https://github.com/Workownix/institute-admission-form-) | Clean, responsive online admission form for an IT institute | HTML · CSS | [🔗 Demo](https://institute-admission-form.vercel.app) |
+| ⚖️ [**BMI Calculator**](https://github.com/Workownix/BMI-Calculator) | Simple and fast Body Mass Index calculator | HTML · CSS · JavaScript | [🔗 Demo](https://bmi-calculator-zeta-gules.vercel.app) |
+| 🎮 [**Tic Tac Toe Game**](https://github.com/Workownix/tic-tac-teo-game) | Modern two-player game with scoreboard | HTML · CSS · JavaScript | [🔗 Play](https://workownix.github.io/tic-tac-teo-game/) |
+| 🎥 [**Interactive Video Banner**](https://github.com/Workownix/banner) | Glassmorphism video banner page with typing animation | HTML · CSS | [🔗 Demo](https://banner-kohl-omega.vercel.app) |
 
 ---
 
